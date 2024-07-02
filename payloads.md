@@ -6,3 +6,12 @@
    "PersistentSession": false
 }
 ```
+# Auth status
+
+## Response
+```json
+{
+   "Active" : true
+}
+
+```
