@@ -347,3 +347,103 @@ HTTP Status=204 No Content
 }
 ```
 
+# System diagnotics snapshot
+
+## Response
+```json
+{
+	"Signals" : 
+	[
+		{
+			"Identifier" : 140,
+			"Unit" : 
+			[
+				"A",
+				"A",
+				"A"
+			],
+			"Value" : 
+			[
+				"2.17",
+				"0.72",
+				"0.51"
+			]
+		},
+		{
+			"Identifier" : 52,
+			"Unit" : 
+			[
+				"A",
+				"A",
+				"A"
+			],
+			"Value" : 
+			[
+				"0.0",
+				"0.0",
+				"0.0"
+			]
+		},
+		{
+			"Identifier" : 53,
+			"Unit" : 
+			[
+				"V",
+				"V",
+				"V"
+			],
+			"Value" : 
+			[
+				"0.0",
+				"0.0",
+				"0.0"
+			]
+		},
+		{
+			"Identifier" : 31,
+			"Unit" : 
+			[
+				"A"
+			],
+			"Value" : 
+			[
+				"0.0"
+			]
+		},
+		{
+			"Identifier" : 127,
+			"Unit" : 
+			[
+				""
+			],
+			"Value" : 
+			[
+				"N/A"
+			]
+		},
+		{
+			"Identifier" : 128,
+			"Unit" : 
+			[
+				""
+			],
+			"Value" : 
+			[
+				"N/A"
+			]
+		},
+		{
+			"Identifier" : 142,
+			"Unit" : 
+			[
+				""
+			],
+			"Value" : 
+			[
+				"Current limiter"
+			]
+		}
+	]
+}
+
+```
