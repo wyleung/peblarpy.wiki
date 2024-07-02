@@ -65,3 +65,213 @@ HTTP Status=204 No Content
 	"WlanStaMacAddr" : "00:0F:11:XX:XX:XX"
 }
 ```
+
+# System session
+
+## Response
+
+```json
+{
+	"data" : 
+	[
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:56:24Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:52:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:47:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:42:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:37:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:32:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:27:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:22:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				775,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:17:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				971,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:12:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				963,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:07:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				1356,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T14:02:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3157,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:57:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3755,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:52:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3723,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:47:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3729,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:42:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3609,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:37:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				3780,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:32:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				4175,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:27:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				418,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:22:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:17:35Z"
+		},
+		{
+			"averagePower" : 
+			[
+				0,
+				0,
+				0
+			],
+			"timestamp" : "2024-07-01T13:12:35Z"
+		}
+	]
+}
+```
