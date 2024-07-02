@@ -21,6 +21,49 @@ HTTP Status=204 No Content
 
 ```
 
+# Config user
+## Response
+```json
+{
+	"BopFallbackCurrent" : 8000,
+	"BopHomeWizardAddress" : "",
+	"BopSource" : "ct",
+	"BopSourceParameters" : "{}",
+	"ConnectedPhases" : 3,
+	"CurrentCtrlBopCtType" : "CTK05-14",
+	"CurrentCtrlBopEnable" : true,
+	"CurrentCtrlBopFuseRating" : 25,
+	"CurrentCtrlFixedChargeCurrentLimit" : 20,
+	"GroundMonitoring" : true,
+	"GroupLoadBalancingEnable" : false,
+	"GroupLoadBalancingFallbackCurrent" : 6,
+	"GroupLoadBalancingMaxCurrent" : 0,
+	"GroupLoadBalancingRole" : "",
+	"HmiBuzzerVolume" : 4,
+	"HmiLedIntensityManual" : 100,
+	"HmiLedIntensityMax" : 100,
+	"HmiLedIntensityMin" : 1,
+	"HmiLedIntensityMode" : "Auto",
+	"LocalSmartChargingAllowed" : true,
+	"PhaseRotation" : "RST",
+	"PredefinedCpoName" : "",
+	"ScheduledChargingAllowed" : true,
+	"ScheduledChargingEnable" : false,
+	"SeccOcppActive" : false,
+	"SeccOcppUri" : "",
+	"SessionManagerChargeWithoutAuth" : false,
+	"SolarChargingAllowed" : true,
+	"SolarChargingEnable" : false,
+	"SolarChargingMode" : "OptimizedSolar",
+	"SolarChargingSource" : "homewizard",
+	"SolarChargingSourceParameters" : "{\"address\":\"p1meter-00XX00\"}",
+	"TimeZone" : "Europe/Amsterdam",
+	"UserDefinedChargeLimitCurrent" : 16,
+	"UserDefinedChargeLimitCurrentAllowed" : true
+}
+
+```
+
 # System info
 
 ## Response
@@ -66,7 +109,7 @@ HTTP Status=204 No Content
 }
 ```
 
-# System session
+# Statistics session
 
 ## Response
 
