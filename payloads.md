@@ -22,6 +22,34 @@ HTTP Status=204 No Content
 ```
 
 # Config user
+
+## Payload
+
+### Patch
+```json
+{
+   "UserDefinedChargeLimitCurrent": 17
+}
+```
+
+```json
+{SolarChargingEnable: false}
+```
+
+```json
+{"SolarChargingEnable":true,"SolarChargingMode":"MaxSolar"}
+```
+
+
+```json
+{SolarChargingMode: "OptimizedSolar"}
+```
+
+
+```json
+{SolarChargingMode: "PureSolar"}
+```
+
 ## Response
 ```json
 {
@@ -318,3 +346,4 @@ HTTP Status=204 No Content
 	]
 }
 ```
+
