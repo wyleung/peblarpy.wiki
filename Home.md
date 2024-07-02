@@ -6,8 +6,8 @@ List of purpose and endpoints found:
 
 | Category | endpoint | description | Example payloads |
 | -------- | -------- | -------- | -------- |
-| Authentication | /api/v1/auth/status | Is client authenticated | [Payload](payloads#auth_status)  |
-| Authentication | /api/v1/config/user | Is client authenticated | [Payload](payloads#config_user)  |
-| Authentication | /api/v1/auth/login | Perform login with password/token | [Payload](payloads#auth_login)  |
+| Authentication | /api/v1/auth/status | Is client authenticated | [payload](payloads#auth_status)  |
+| Authentication | /api/v1/config/user | Is client authenticated | [payload](payloads#config_user)  |
+| Authentication | /api/v1/auth/login | Perform login with password/token | [payload](payloads#auth-login)  |
 
 | | | | |
